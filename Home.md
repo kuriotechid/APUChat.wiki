@@ -12,8 +12,8 @@ git commit -m "Use workspace directory and .gitignore from apu branch"
 ### Push ke remote repository 
 `git push origin apuchat1.0`
 
-# Use Case: {Nama Use Case}
-*Use case ini bertujuan untuk mendokumentasikan proses {deskripsi singkat tentang use case}.*
+# Use Case: {menambah branch baru di local repository}
+*Use case ini bertujuan untuk mendokumentasikan proses penambahan branch baru di repository lokal.*
 
 ## 1. Informasi Dasar
 - **ID Use Case:** UC-{Nomor ID Use Case}
