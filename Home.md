@@ -25,7 +25,9 @@ git commit -m "Use workspace directory and .gitignore from apu branch"
 - **Aktor Pendukung:** {Aktor lain yang mendukung atau terlibat dalam use case ini}
 
 ## 3. Prakondisi
-- terdapat perubahan / penambahan branch baru pada remote repository yang dilakukan di komputer lain  
+- {Prakondisi yang harus dipenuhi sebelum use case ini dapat dimulai}
+- terdapat perubahan / penambahan branch baru pada remote repository yang dilakukan di komputer lain
+- sudah membuka pycharm dan masuk ke direktory project   
 
 ## 4. Alur Utama
 {Gunakan format berikut untuk setiap langkah dalam alur utama.}
@@ -42,7 +44,9 @@ git checkout -b apuchat1.0 origin/apuchat1.0
 {Deskripsi alur alternatif, dengan langkah-langkah yang terlibat}
 
 ## 6. Paskakondisi
-- {komputer lain / workstation di lab  / laptop mendapatkan dan menggunakan branch baru}
+{Deskripsi kondisi yang harus dipenuhi setelah use case selesai}
+
+- komputer lain / workstation di lab  / laptop mendapatkan dan menggunakan branch baru
 
 ## 7. Catatan Tambahan
 - {Catatan atau keterangan tambahan terkait use case ini}
