@@ -39,7 +39,9 @@ git checkout -b apuchat1.0 origin/apuchat1.0
 ```
 ## 5. Alur Alternatif
 {Deskripsikan alur alternatif yang mungkin terjadi selama use case ini.}
-
+```
+git pull origin apuchat1.0
+```
 ### 5.1 {Nama Alur Alternatif}
 {Deskripsi alur alternatif, dengan langkah-langkah yang terlibat}
 
