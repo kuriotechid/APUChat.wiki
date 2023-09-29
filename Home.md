@@ -17,7 +17,7 @@ git commit -m "Use workspace directory and .gitignore from apu branch"
 
 ## 1. Informasi Dasar
 - **ID Use Case:** UC-{Nomor ID Use Case}
-- **Nama Use Case:** {Nama Use Case}
+- **Nama Use Case:** menggunakan branch baru dari remote repository 
 - **Deskripsi Singkat:** {Deskripsi singkat tentang use case ini}
 
 ## 2. Aktor
@@ -25,7 +25,7 @@ git commit -m "Use workspace directory and .gitignore from apu branch"
 - **Aktor Pendukung:** {Aktor lain yang mendukung atau terlibat dalam use case ini}
 
 ## 3. Prakondisi
-- {Prakondisi yang harus dipenuhi sebelum use case ini dapat dimulai}
+- terdapat perubahan / penambahan branch baru pada remote repository yang dilakukan di komputer lain  
 
 ## 4. Alur Utama
 {Gunakan format berikut untuk setiap langkah dalam alur utama.}
