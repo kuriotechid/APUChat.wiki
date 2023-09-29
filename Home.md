@@ -30,10 +30,11 @@ git commit -m "Use workspace directory and .gitignore from apu branch"
 ## 4. Alur Utama
 {Gunakan format berikut untuk setiap langkah dalam alur utama.}
 
-1. {Aktor} {aksi yang dilakukan aktor}.
-2. {Sistem} {respons sistem terhadap aksi aktor}.
-3. {dan seterusnya}
-
+```
+git fetch origin 
+git branch -a 
+git checkout -b apuchat1.0 origin/apuchat1.0
+```
 ## 5. Alur Alternatif
 {Deskripsikan alur alternatif yang mungkin terjadi selama use case ini.}
 
